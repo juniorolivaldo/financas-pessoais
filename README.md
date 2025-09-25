@@ -23,19 +23,11 @@ npm install
 ng serve
 ```
 
-### Novo Frontend (experimental)
-```bash
-cd frontend2-app
-npm install
-ng serve
-```
-
 Acesse: http://localhost:4200
 
 ## Estrutura do Projeto
 - `backend/` - API Node.js/Express
 - `frontend/` - Angular principal
-- `frontend2-app/` - Nova estrutura Angular CLI (em desenvolvimento)
 
 ## Funcionalidades
 - Cadastro e login de usuário
